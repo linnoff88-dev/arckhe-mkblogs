@@ -69,7 +69,35 @@
     /* Dark mode - bordas suavizadas */
     .dark .border-dark-600 { border-color: #374151; }
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
-  </style>
+  
+/* === ARCKHÉ Responsive === */
+@media (max-width: 768px) {
+    body { font-size: 15px; }
+    .wrap, .container, .maxw { padding: 0 1rem; }
+    h1 { font-size: 1.8rem; }
+    h2 { font-size: 1.4rem; }
+    h3 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .nav, .menu { flex-wrap: wrap; }
+    .btn, .cta { width: 100%; text-align: center; }
+    .hero, .banner { padding: 2rem 1rem; }
+    table { display: block; overflow-x: auto; }
+    pre { font-size: 0.8rem; overflow-x: auto; }
+    img, video { max-width: 100%; height: auto; }
+}
+@media (max-width: 480px) {
+    body { font-size: 14px; }
+    h1 { font-size: 1.5rem; }
+    h2 { font-size: 1.2rem; }
+    .grid, .cols { grid-template-columns: 1fr; }
+    .btn, .cta { padding: 0.7rem 1rem; }
+}
+@media (min-width: 1200px) {
+    .wrap, .container { max-width: 1100px; margin: 0 auto; }
+}
+/* Viewport meta (se não existir) */
+
+</style>
 </head>
 <body class="bg-dark-900 text-neutral-100 min-h-screen">
 
@@ -255,7 +283,7 @@
           </button>
           <div class="topic-explanation px-6 pb-4">
             <div class="bg-dark-700/50 rounded-lg p-4 space-y-3 ml-9">
-              <div><span class="text-rose-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Named volumes do Docker (<code class="text-rose-400">postgres_data</code>, <code class="text-rose-400">redis_data</code>, <code class="text-rose-400">postiz_uploads</code>) que vivem em <code class="text-rose-400">/var/lib/docker/volumes/</code> e sobrevivem a <code class="text-rose-400">docker compose down</code>. Ou bind mounts pra <code class="text-rose-400">/srv/mkblogs/data</code> quando você quer ver os arquivos direto no host.</p></div>
+              <div><span class="text-rose-400 font-semibold">O que é:</span><p class="text-neutral-300 text-sm">Named volumes do Docker (<code class="text-rose-400">postgres_data</code>, <code class="text-rose-400">redis_data</code>, <code class="text-rose-400">postiz_uploads</code>) que vivem em <code class="text-rose-400">/var/lib/docker/volumes/</code> e sobrevivem a <code class="text-rose-400">docker compose down</code>. Ou bind mounts pra <code class="text-rose-400">/srv/arckhe-mkblogs/data</code> quando você quer ver os arquivos direto no host.</p></div>
               <div><span class="text-rose-400 font-semibold">Por que aprender:</span><p class="text-neutral-300 text-sm">Container sem volume = dado evaporado no primeiro <code class="text-rose-400">docker compose down -v</code>. Volume mal configurado = backup quebrado porque você está fazendo dump de pasta vazia. Saber exatamente onde cada dado mora é pré-requisito pra dormir tranquilo.</p></div>
               <div><span class="text-rose-400 font-semibold">Conceitos-chave:</span><p class="text-neutral-300 text-sm">Named volume vs bind mount vs tmpfs; <code class="text-rose-400">docker volume ls</code>, <code class="text-rose-400">inspect</code>, <code class="text-rose-400">prune</code>; nunca usar volume pra banco em prod sem backup; UID/GID consistente entre host e container; cuidado com NFS pra Postgres (lock issues).</p></div>
             </div>
