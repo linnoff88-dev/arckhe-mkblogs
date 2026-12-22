@@ -1,22 +1,22 @@
-[![arckhe-mkblogs — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mkblogs/)
-
 # arckhe-mkblogs — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-mkblogs](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-mkblogs/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-mkblogs/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-mkblogs/](https://linnoff88-dev.github.io/arckhe-mkblogs/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `curso/` | Conteúdo publicado |
+- `curso`
+- `index.html`
 
-## Navegação
+## Na mesma família (N13)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-mkblogs/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-mkblogs)
+Outros projetos do núcleo **N13** — Educação ARCKHÉ (cursos temáticos avulsos):
+
+- [curso-monetizacao](https://linnoff88-dev.github.io/arckhe-curso-monetizacao/guia/)
+- [do-prompt-ao-papel](https://linnoff88-dev.github.io/arckhe-do-prompt-ao-papel/guia/)
+- [curso-cinema-ia](https://linnoff88-dev.github.io/arckhe-curso-cinema-ia/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-mkblogs](https://github.com/linnoff88-dev/arckhe-mkblogs)
+ARCKHÉ AI · [arckhe-mkblogs](https://github.com/linnoff88-dev/arckhe-mkblogs)
